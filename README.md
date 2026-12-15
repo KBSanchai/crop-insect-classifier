@@ -687,3 +687,8 @@ This project was developed as an academic B.Tech final-year project. All Rights 
     <a href="https://huggingface.co">HuggingFace</a>
   </p>
 </div>
+
+## Crop and insect classifier assets
+
+This repository also includes the original crop and insect classification materials: MinorProjectModel.ipynb, trained ResNet18 model weights, and evaluation plots for insect and fertilizer classes.
+
